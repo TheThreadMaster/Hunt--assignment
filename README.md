@@ -1,6 +1,6 @@
 Assignment Task Summary
 
-Task 1: Local Laravel Setup and Environment Configuration
+Initial setup: Local Laravel Setup and Environment Configuration
 
 Downloaded and extracted the provided Laravel project.
 Configured the project to run locally using localhost:8000 instead of the production domain.
