@@ -1,0 +1,213 @@
+{
+  "id": "4308d4c6-8118-43b8-a628-7938aa1d1790",
+  "version": "3.0",
+  "name": "Hunt",
+  "url": "http://www.google.com",
+  "urls": [
+    "http://www.google.com"
+  ],
+  "plugins": [],
+  "suites": [
+    {
+      "id": "ecc7f047-32ab-45c0-9cb3-020f56fd80a3",
+      "name": "New Suite",
+      "parallel": false,
+      "persistSession": false,
+      "tests": [
+        "50d4a832-87de-4368-8ba7-14a9a778062c"
+      ],
+      "timeout": 30000
+    }
+  ],
+  "tests": [
+    {
+      "id": "50d4a832-87de-4368-8ba7-14a9a778062c",
+      "name": "New Test",
+      "commands": [
+        {
+          "id": "84ad355a-840c-47aa-8dea-863ac2521176",
+          "command": "open",
+          "target": "/",
+          "value": ""
+        },
+        {
+          "command": "click",
+          "target": "css=.ikrT4e",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "de166337-6417-47d7-bfa8-2e7871b78b6f",
+          "targets": [
+            [
+              "css=.ikrT4e",
+              "css:finder"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a97cacd1-c950-4871-95e1-86ed24761720",
+      "name": "Login",
+      "commands": [
+        {
+          "id": "0aa0d24a-99f3-4366-bf8a-2a5c6fd92e11",
+          "command": "open",
+          "target": "",
+          "value": ""
+        },
+        {
+          "command": "type",
+          "target": "id=email",
+          "value": "Test@example.com",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "79bcb156-3d1c-42c6-ba76-0ed13e8f0cf5",
+          "targets": [
+            [
+              "id=email",
+              "id"
+            ],
+            [
+              "name=email_address",
+              "name"
+            ],
+            [
+              "css=#email",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='email'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formAuthentication']/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "",
+          "value": "",
+          "id": "44ae57d7-6fba-42f5-9b25-49e333340806",
+          "isBreakpoint": false
+        },
+        {
+          "command": "type",
+          "target": "id=password",
+          "value": "password123",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "048b325d-01fd-42c3-b027-903298957f5e",
+          "targets": [
+            [
+              "id=password",
+              "id"
+            ],
+            [
+              "name=password",
+              "name"
+            ],
+            [
+              "css=#password",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='password'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formAuthentication']/div[2]/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=password",
+          "value": "${KEY_ENTER}",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "a2c16d42-f109-4521-b69a-7ace81496ce8",
+          "targets": [
+            [
+              "id=password",
+              "id"
+            ],
+            [
+              "name=password",
+              "name"
+            ],
+            [
+              "css=#password",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='password'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formAuthentication']/div[2]/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ceec5ded-6dae-4e03-aa89-399653e8cd33",
+      "name": "Logout",
+      "commands": [
+        {
+          "id": "f5416b3e-e3c8-4c6c-95ad-2ef155328eaa",
+          "command": "open",
+          "target": "/",
+          "value": ""
+        },
+        {
+          "command": "click",
+          "target": "linkText=Logout",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "51ea2393-e3b9-4f9f-aa79-9f108b89b7c2",
+          "targets": [
+            [
+              "linkText=Logout",
+              "linkText"
+            ],
+            [
+              "css=.menu-item:nth-child(2) > .menu-link",
+              "css:finder"
+            ],
+            [
+              "xpath=(//aside[@id='layout-menu']/ul/li[2]/a)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=(//a[@href='http://localhost:8000/logout'])[1]",
+              "xpath:href"
+            ],
+            [
+              "xpath=//a[contains(.,'Logout')]",
+              "xpath:innerText"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "snapshot": {
+    "dependencies": {},
+    "tests": [],
+    "jest": {
+      "extraGlobals": []
+    }
+  }
+}
